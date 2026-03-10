@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos</title>
+    <link rel="preload" href="../css/normalize.css" as="style"/>
+    <link rel="stylesheet" href="../css/normalize.css">    <!-- Normalize es la libreria que debe cargar primero-->
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <!-- Enlazo la hoja de CSS -->
+    <link rel="preload" href="../css/style.css" as="style"/>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <!-- Header: TOPE de la Página -->
+    <header>    
+    <h1 class="titulo">Facundo Costella <span>Freelancer</span></h1>    
+    </header> 
+
+    <!-- Dentro de <NAV> van todos los enlaces -->
+    <div class="nav-bg">
+       <div class="contenedor">
+            <nav class="enlaces-principalPag">
+                <a href="/index.html">Inicio</a>
+                <a href="/pages/sobremi.html">Sobre Mí</a>    
+                <a href="/pages/proyectos.html" class="active">Proyectos</a>
+                <a href="/pages/contacto.html">Contacto</a>
+            </nav>
+        </div>   
+    </div> <!--     CIERRE MENÚ NAVEGACIÓN      -->
+
+    <!-- Dentro del MAIN va todo el contenido principal -->
+    <main class="contenedorPaginas sombra">
+        <section class="proyectos">
+        <p class="textoProyectos">
+            En mi repositorio de GitHub comparto diversos proyectos académicos y personales desarrollados durante mi formación en Ingeniería en Sistemas. <br><br> 
+            Entre ellos se incluyen aplicaciones backend construidas con Java y Spring Boot, ejercicios de desarrollo web con HTML, CSS, JavaScript y React, trabajos vinculados al diseño y modelado de sistemas utilizando UML. 
+            Estos proyectos reflejan mi proceso de aprendizaje en áreas como desarrollo de APIs, manejo de bases de datos SQL y construcción de interfaces web, así como mi interés por seguir mejorando mis habilidades a través 
+            de la práctica y la experimentación.
+            <br><br> 
+            Actualmente estoy desarrollando nuevos proyectos mientras continúo formándome en desarrollo web. 
+        <div class="gridProyectos">
+            <div class="cardProyecto">
+                <img src="/img/github.webp" alt="Repositorio GitHub">
+                <h3>Repositorio GitHub</h3>
+                <a href="https://github.com/FacundoCostella" target="_blank">
+                    Ver GitHub
+                </a>
+            </div>
+        </div>
+
+        <h3 class="proximos">Próximos proyectos</h3>
+            <ul class="listaProximos">
+                <li>Landing page responsive</li>
+                <li>Formulario con validación en JavaScript</li>
+                <li>API REST con Spring Boot</li>
+            </ul>
+        </section>
+    </main>
+    <footer class="footer">
+    <p>Todos los derechos reservados. Facundo Costella freelancer</p>
+    </footer>
+
+</body>
+
+</html>

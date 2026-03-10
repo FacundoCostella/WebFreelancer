@@ -1,0 +1,526 @@
+:root {                             /*Customs Properties*/
+    --blanco: #ffffff;
+    --oscuro: #212121;
+    --primario: #1A826D;          /*Armo mi paleta de colores*/
+    --secundario: #045446;
+    --secundarioOscuro: #023D33;   
+    --gris: #D0DBDB;
+    --grisClarito: #F5F7F7;
+    --grisOscuro: #9AABAB;
+    --grisNegro: #354040;
+    --amarillo: #FCFF5C;
+}
+
+html{
+    font-size: 62.5%;
+    box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+body{
+    font-size: 16px;    /* 1rem = 10px */
+    font-family: 'Fredoka', sans-serif;     /* Cargo la fuente de Google Fonts */
+    background-color: var(--gris);
+}
+
+.titulo{
+    text-align: center; 
+    font-size: 3.8rem;
+    font-weight: 600;
+}
+
+.titulo span{
+    font-size: 2rem;
+}
+
+.serviciosSubtitulo{
+    font-weight: 500;
+}
+
+.legend{
+    font-weight: 600;
+}
+
+footer{
+    font-weight: 400;
+}
+
+/*  CONTENEDORES    */
+.contenedor{                /*Contenedor navegacion principal*/
+    max-width: 120rem;
+    margin: 0 auto;
+    text-align: center;
+}
+.contenedorServicios{
+    max-width: 120rem;
+    margin: 0 auto;
+    text-align: center;
+    background-color: var(--blanco);
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    border-radius: 0.4rem;
+}
+
+.contenedorServicios h2{
+    font-size: 3rem;
+}
+
+.sombra{
+    box-shadow: 0px 0px 15px 1px rgba(87,85,85,0.75);
+    -webkit-box-shadow: 0px 0px 15px 1px rgba(87,85,85,0.75);
+    -moz-box-shadow: 0px 0px 15px 1px rgba(87,85,85,0.75);
+}
+
+/*Navegacion enlaces principales*/
+.nav-bg{
+    background-color: var(--primario);
+}
+
+.enlaces-principal{
+    font-weight: 500; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .enlaces-principal{
+        flex-direction: row;
+    }
+}
+
+.enlaces-principal a{
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 2rem;
+    padding: 1rem;
+    width: 100%;
+
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.enlaces-principal a:hover{                 /*hover se refiere a cuando pasas el puntero x encima*/
+    background-color: var(--secundario);
+    color: var(--amarillo);
+}
+
+nav a.active{
+    background-color: var(--secundarioOscuro);
+    color: var(--blanco);
+}
+
+/*  IMAGEN    */
+.dev {
+    background-image: url(../img/dev.png);
+    background-repeat: no-repeat;
+    background-size: cover; 
+    /* Centramos para que si sobran lados, sea simétrico */
+    background-position: center 90%;
+    height: 450px; 
+    padding: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    position: relative;
+}
+/* Texto sobre Imagen */
+.contenido-dev {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;     /* centra horizontalmente */
+
+    background-color: rgba(0, 0, 0, 0.4);
+    color: #ffffff;
+    text-align: center;
+}
+
+.ubicacion{
+    font-size: 25px;
+    display: flex;
+    align-items: center;        /* centra verticalmente */
+    justify-content: center;    /* centra todo horizontalmente */
+    gap: 10px;                  /* espacio entre icono y texto */
+}
+
+.Boton {
+    color: var(--gris);
+    text-decoration: none;
+    font-size: 2rem;
+    padding: 1rem 2rem;
+    background-color: #1A826D;
+    border-radius: 0.4rem;
+    margin-top: 6rem; /* lo baja */
+    font-weight: 600;
+    width: 90%;
+}
+
+.Boton:hover{
+    color: var(--blanco);
+    background-color: var(--secundario);
+}
+
+@media (min-width: 480px) {
+    .Boton{
+        width: auto;
+    }
+}
+
+/* SERVICIOS */
+@media (min-width: 768px) {
+    .servicios{
+    align-items: start;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 1rem;
+    }
+}
+
+.servicio{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.servicio h3{
+    color: var(--secundario);
+    font-weight: bold;
+}
+
+.servicio p{
+    line-height: 2;
+    text-align: center;
+}
+
+.servicio .icono{
+    height: 15rem;
+    width: 15rem;
+    background-color: var(--gris);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contacto{
+    width: 95%;
+    border-radius: 2rem;
+    display: flex;
+    justify-content: center;  /* centra el texto horizontal */
+    align-items: center;
+
+    background-color: var(--gris);
+    color: var(--oscuro);
+    padding: 0.5rem 0;
+}
+
+.formulario{
+    background-color: var(--grisOscuro);
+    width: min( 60rem, 100% );              /*Utiliza el valor más chico*/
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.formulario fieldset{
+    border: none;
+}
+
+.formulario legend{
+    color: var(--amarillo);
+    text-transform: uppercase;
+    background-color: var(--grisNegro);
+    width: min( 60rem, 100% );       
+    padding: 0.5rem;
+    border-radius: 1rem;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .contenedor-campos{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);  /*CREO DOS COLUMNAS IGUALES*/
+    grid-template-rows: auto auto 20rem;    /*3 FILAS*/
+    column-gap: 1rem;
+
+    .campo:nth-child(3),
+    .campo:nth-child(4){
+        grid-column: 1/3;
+    }
+
+    }
+}
+
+.contenedor-campos{
+    display: grid;
+}
+
+.campo{
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.campo label{
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.campo textarea{
+    height: 15rem;
+}
+
+.input-text{
+    background-color: var(--gris);
+    width: 100%;
+    border: none;
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+
+.botonEnviar{
+    background-color: var(--primario);
+    text-decoration: none;
+    padding: 1rem;
+    border: none;
+    border-radius: 0.4rem;
+    font-weight: 600;
+    width: 80%;   
+    display: block;
+    margin: 0 auto;
+}
+
+.botonEnviar:hover{
+    color: var(--blanco);
+    background-color: var(--secundario);
+}
+
+@media (min-width: 480px) {
+    .botonEnviar{
+        width: auto;
+    }
+}
+
+.footer{
+    font-weight:100;
+    text-align: center;
+}
+/*NAVEGACION PÁGINAS*/
+.nav-bg{
+    background-color: var(--primario);
+}
+
+.enlaces-principalPag{
+    font-weight: 500; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .enlaces-principalPag{
+        flex-direction: row;
+    }
+}
+
+.enlaces-principalPag a{
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 2rem;
+    padding: 1rem;
+    width: 100%;
+
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.enlaces-principalPag a:hover{                 /*hover se refiere a cuando pasas el puntero x encima*/
+    background-color: var(--secundario);
+    color: var(--amarillo);
+}
+
+nav a.active{
+    background-color: var(--secundarioOscuro);
+    color: var(--blanco);
+}
+
+
+/*SOBRE MI*/
+.contenedorPaginas{
+    max-width: 120rem;
+    min-height: 100vh;
+    margin: 1rem auto;
+    background-color: var(--blanco);
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    border-radius: 0.4rem;
+
+    scroll-snap-align: none;
+}
+.contenedorPaginas h2{      /*TITULOS CENTRADOS*/
+    text-align: center;
+}
+.contenedorPaginas h3{
+    margin-bottom: 0rem;
+}
+.textoSobreMi{
+    padding-left: 2rem;
+    padding-right: 2rem;
+    text-align: justify;
+}
+.textoSobreMi p{
+    line-height: 1.5;
+}
+/*  IMAGEN UTN    */
+.contenedorUTN{
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+    margin-bottom: 4rem;
+}
+.contenedorUTN img{
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+}
+/*ICONOS*/
+.tecnologias{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 1rem;
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.tecnologia{
+    padding: 1.5rem;
+    border-radius: 1rem;
+    background-color: #f5f5f5;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tecnologia i{
+    font-size: 4rem;
+    transition: transform 0.3s ease;
+}
+
+.tecnologia p{
+    margin-top: 0.5rem;
+    font-weight: bold;
+}
+
+/* animación hover */
+.tecnologia:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.tecnologia:hover i{
+    transform: scale(1.2);
+}
+
+/*PAGINA PROYECTOS*/
+.textoProyectos{
+    padding-left: 2rem;
+    padding-right: 2rem;
+    text-align: justify;
+    line-height: 1.5;
+}
+.linkGitHub{
+    text-align: center;
+}
+
+.gridProyectos{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.cardProyecto{
+    background-color: var(--blanco);
+    padding: 2rem;
+    border-radius: 1rem;
+    text-align: center;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.cardProyecto img{
+    width: 100px;
+    margin-bottom: 1rem;
+}
+
+.cardProyecto a{
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.8rem 1.5rem;
+    background-color: var(--secundarioOscuro);
+    color: var(--blanco);
+    text-decoration: none;
+    border-radius: .5rem;
+}
+.cardProyecto a:hover{
+    color: var(--amarillo);
+    background-color: var(--secundario);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.cardProyecto:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+.proximos{
+    margin-left: 2rem;
+}
+.listaProximos{
+    line-height: 2;
+}
+
+/*  PAGINA PROYECTOS    */
+.textoContacto{
+    padding-left: 2rem;
+    padding-right: 2rem;
+    text-align: center;
+    line-height: 1.5;
+}
+.contacto-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+}
+.contacto-card{
+    background-color: var(--grisClarito);
+    padding: 3rem;
+    border-radius: 1rem;
+    text-align: center;
+    text-decoration: none;
+    color: var(--negro);
+    box-shadow: 0 0 1rem rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.contacto-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 2rem rgba(0,0,0,0.2);
+}
+.whatsapp svg{
+    fill: #25D366;
+}
+
+.gmail svg{
+    fill: #EA4335;
+}

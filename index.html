@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CursoUdemy</title>
+    <link rel="preload" href="css/normalize.css" as="style"/>
+    <link rel="stylesheet" href="css/normalize.css">    <!-- Normalize es la libreria que debe cargar primero-->
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <!-- Enlazo la hoja de CSS -->
+    <link rel="preload" href="css/style.css" as="style"/>
+    <link rel="stylesheet" href="css/style.css"/>
+</head>
+
+<body>
+    <!-- Header: TOPE de la Página -->
+    <header>    
+    <h1 class="titulo">Facundo Costella <span>Freelancer</span></h1>    
+    </header> 
+
+    <!-- Dentro de <NAV> van todos los enlaces -->
+    <div class="nav-bg">
+        <div class="contenedor">
+            <nav class="enlaces-principal">
+                <a href="index.html" class="active">Inicio</a>
+                <a href="pages/sobremi.html">Sobre Mí</a>    
+                <a href="pages/proyectos.html">Proyectos</a>
+                <a href="pages/contacto.html">Contacto</a>
+            </nav>
+        </div>
+    </div>
+    
+    <!-- Si tengo un h2, h3, etc. Va dentro de un class="servicio" <section> -->
+    <section class="dev">
+        
+        <div class="contenido-dev">
+            <h2 class="titulo">Diseño y Desarrollo Web Freelancer</h2>
+        
+            <!-- Pin de UBICACIÓN -->
+            <p class="ubicacion">
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="#ffffff" class="icon icon-tabler icons-tabler-filled icon-tabler-map-pin"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M18.364 4.636a9 9 0 0 1 .203 12.519l-.203 .21l-4.243 4.242a3 3 0 0 1 -4.097 .135l-.144 -.135l-4.244 -4.243a9 9 0 0 1 12.728 -12.728zm-6.364 3.364a3 3 0 1 0 0 6a3 3 0 0 0 0 -6" />
+            </svg>
+            Mendoza, Argentina
+            </p>
+
+            <!-- Boton para contactar -->
+            <a class="Boton" href="#contacto">Contactar</a>
+        </div>
+    </section>
+
+    <!-- Dentro del MAIN va todo el contenido principal -->
+    <main class="contenedorServicios sombra">
+        <h2>Mis Servicios: </h2>
+
+        <div class="servicios">
+            <!-- Como hay un h3 debajo, va un SECTION -->
+            <section class="servicio">
+                <h3 class="serviciosSubtitulo">Diseño Web</h3>
+                <div class="icono">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="#264E5B"><path d="M126-427q-2-13-3-26t-1-27q0-75 28-140.5t76.5-114q48.5-48.5 114-77T480-840q74 0 139.5 28.5t114.5 77q49 48.5 77 114T839-480q0 14-1 27t-3 26h-61q2-13 3.5-26t1.5-27q0-13-1-26t-3-26H631q1 13 1.5 26t.5 26q0 14-.5 26.5T631-427h-59q1-11 1-22v-54q0-15-2-29H390q-2 14-2.5 29t-.5 32v22q0 11 1 22h-59q-1-13-1.5-26t-.5-27q0-13 .5-26t1.5-26H186q-2 13-3 26t-1 26q0 14 1.5 27t3.5 26h-61Zm77-165h133q9-54 25-96t43-82q-69 18-122 65t-79 113Zm195 0h164q-8-53-30-101t-52-92q-30 44-52 92t-30 101Zm226 0h134q-26-66-79.5-113T556-770q27 40 43 82t25 96ZM450-120v-52q0-57-39-96t-96-39H80v-60h235q50 0 93 23t72 63q29-40 71.5-63t92.5-23h236v60H644q-56 0-95 39.5T510-172v52h-60Z"/></svg>
+                </div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ante massa, fringilla quis nisi non,
+                    posuere bibendum nibh. In eget.
+                </p>
+            </section>
+
+            <section class="servicio">
+                <h3 class="serviciosSubtitulo">Aplicaciones Móviles</h3>
+                <div class="icono">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="#264E5B"><path d="M40-239q8-106 65-196.5T256-579l-75-129q-3-9-.5-18t10.5-14q9-5 19.5-2t15.5 12l74 127q86-37 180-37t180 37l75-127q5-9 15.5-12t19.5 2q8 5 11.5 14.5T780-708l-76 129q94 53 151 143.5T920-239H40Zm275-125q15-15 15-35t-15-35q-15-15-35-15t-35 15q-15 15-15 35t15 35q15 15 35 15t35-15Zm400 0q15-15 15-35t-15-35q-15-15-35-15t-35 15q-15 15-15 35t15 35q15 15 35 15t35-15Z"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="#264E5B"><path d="M160-615v-60h60v60h-60Zm0 335v-275h60v275h-60Zm292 0H347q-24.75 0-42.37-17.63Q287-315.25 287-340v-280q0-24.75 17.63-42.38Q322.25-680 347-680h105q24.75 0 42.38 17.62Q512-644.75 512-620v280q0 24.75-17.62 42.37Q476.75-280 452-280Zm-105-60h105v-280H347v280Zm228 60v-60h165v-114H635q-24.75 0-42.37-17.63Q575-489.25 575-514v-106q0-24.75 17.63-42.38Q610.25-680 635-680h165v60H635v106h105q24.75 0 42.38 17.62Q800-478.75 800-454v114q0 24.75-17.62 42.37Q764.75-280 740-280H575Z"/></svg>
+                </div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ante massa, fringilla quis nisi non,
+                    posuere bibendum nibh. In eget.
+                </p>
+            </section>
+
+            <section class="servicio">
+                <h3 class="serviciosSubtitulo">E-Commerce</h3>
+                <div class="icono">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="#264E5B"><path d="M880-740v520q0 24-18 42t-42 18H140q-24 0-42-18t-18-42v-520q0-24 18-42t42-18h680q24 0 42 18t18 42ZM140-631h680v-109H140v109Zm0 129v282h680v-282H140Zm0 282v-520 520Z"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="40px" fill="#264E5B"><path d="M470-320h29v-32q28-4 47.5-23t19.5-49q0-26-20-43.5T500-496v-74q10 3 16.5 10t9.5 17l36-15q-7-21-24-33.5T500-608v-32h-30v31q-28 3-47.5 20.5T403-542q0 27 20.5 45t46.5 29v79q-16-5-27-17t-15-28l-35 15q8 28 28 46t49 22v31Zm30-70v-66q11 5 19.5 12t8.5 21q0 16-8 22.5T500-390Zm-30-119q-11-5-20-12t-9-21q0-14 9-20.5t20-8.5v62ZM320-200q-117 0-198.5-81.5T40-480q0-117 81.5-198.5T320-760h320q117 0 198.5 81.5T920-480q0 117-81.5 198.5T640-200H320Zm0-66.67h320q88.53 0 150.93-62.36 62.4-62.35 62.4-150.83 0-88.47-62.4-150.97T640-693.33H320q-88.53 0-150.93 62.36-62.4 62.35-62.4 150.83 0 88.47 62.4 150.97T320-266.67ZM480-480Z"/></svg>     
+                </div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ante massa, fringilla quis nisi non,
+                    posuere bibendum nibh. In eget.
+                </p>
+            </section>
+        </div>
+    
+    <section id="contacto" class="servicio">
+    <h2 class="contacto">Contacto:</h2>
+    <!-- FORMULARIO -->
+     <form class="formulario">
+        <fieldset>
+            <legend class="legend">Ingrese sus datos para contactarnos.</legend>
+            <div class="contenedor-campos">
+                <div class="campo">
+                    <label>Nombre y Apellido: </label>
+                    <input class="input-text" type="text" placeholder="Ingrese su nombre y apellido."/>
+                </div>
+
+                <div class="campo">
+                    <label>Número telefónico: </label>
+                    <input class="input-text" type="tel" placeholder="Ingrese su número telefónico."/>
+                </div>
+
+                <div class="campo">
+                    <label>Mail: </label>
+                    <input class="input-text" type="email" placeholder="Ingrese su correo electrónico."/>
+                </div>
+
+                <div class="campo">
+                    <label>Cuentenos brevemente su idea: </label>
+                    <textarea class="input-text"> </textarea>  <!-- Con TEXTAREA pongo un casillero para que el usuario escriba -->
+                </div>
+            </div>  
+                    <!--CIERRRE CONTENEDOR CAMPOS -->
+            <div>
+                <button class="botonEnviar" type="submit">Enviar</button>
+            </div>
+        </fieldset>
+     </form>
+    </section>
+</main>
+    
+    <!-- FOOTER es el pie de página -->
+    <footer class="footer">
+    <p>Todos los derechos reservados. Facundo Costella freelancer</p>
+    </footer>
+
+</body>
+</html>
